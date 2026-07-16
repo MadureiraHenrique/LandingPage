@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Inika:wght@400;700&family=Itim&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Galindo&family=Geist+Pixel&family=Inika:wght@400;700&family=Itim&display=swap");
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+.btn {
+    background-color: #381d12;
+    font-family: "Inika", serif;
+    border-radius: 10px;
+    padding: 15px 25px;
+    color: #FFF;
+}
+
+.title {
+    font-family: "Galindo", sans-serif;
+}
+
+.list {
+    font-family: "Inika", serif;
+    font-size: larger;
+    display: flex;
+    gap: 20px;
+}
+
+.list .list__item a {
+    color: #fff;
+}
+
+.background {
+    width: 100vw;
+    height: 700px;
+}
+
+header {
+    background-color: #381d12;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.home a {
+    text-decoration: underline;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Itim", serif;
+}
+
+.main__content {
+    background-image: url("../assets/Background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: none;
+}
+
+.menu__list__card .card__content {
+    display: block;
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    background-color: aqua;
+}
+
+footer {
+    background-color: #381d12;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .icon {
+    width: 50px;
+    height: 60px;
+}
