@@ -1,131 +1,154 @@
 <!doctype html>
-
-<html lang="en">
+<html lang="pt-BR">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="/front/style.css" />
-        <title>SenaiCoffee</title>
+        <link rel="stylesheet" href="./front/style.css" />
+        <title>Senai Coffee</title>
     </head>
 
     <body>
         <header class="header">
-            <section class="header__logo header__leftside">
-                <img src="./assets/Logo.png" alt="" />
+            <section class="header__logo">
+
+                <img src="./assets/Logo.png" alt="Logo Senai Coffee" />
             </section>
 
-            <section class="header__rightside">
-                <nav class="menu">
-                    <ul class="list">
-                        <li class="list__item home"><a href="">Inicio</a></li>
-                        <li class="list__item menu"><a href="">Cardápio</a></li>
-                        <li class="list__item about"><a href="">Sobre</a></li>
-                    </ul>
-                </nav>
-            </section>
+            <nav class="header__menu">
+                <ul class="list">
+                    <li class="list__item active"><a href="#">Inicio</a></li>
+                    <li class="list__item"><a href="#">Cardápio</a></li>
+                    <li class="list__item"><a href="#">Sobre</a></li>
+                </ul>
+            </nav>
         </header>
 
         <main class="main">
-            <!-- background with coffee -->
             <section class="main__content">
-                <h1 class="main__content__title title">
-                    O café perfeito para o seu dia
-                </h1>
-                <p class="main__content__paragraph">
-                    Café preparado com carinho para alunos, professores e
-                    visitantes
-                </p>
-                <a class="main__content__btn btn" href="">Ver Cardápio</a>
+                <div class="main__text-box">
+                    <h1 class="main__content__title title">
+                        O café perfeito<br />para o seu dia
+                    </h1>
+                    <p class="main__content__paragraph">
+                        Café preparado com carinho para<br />alunos, professores
+                        e visitantes
+                    </p>
+                    <a class="main__content__btn btn" href="#">Ver Cardápio</a>
+                </div>
             </section>
 
             <section class="menu">
-                <h1 class="menu__title title">Cardápio</h1>
-                <img class="line" src="./assets/Line.png" alt="" />
+                <div class="section-heading">
+                    <h1 class="title">Cardápio</h1>
+                    <img
+                        class="line"
+                        src="./assets/Line.png"
+                        alt="Linha decorativa"
+                    />
+                </div>
 
-                <section class="menu__content">
-                    <ul class="menu__list">
-                        <li class="menu__list__card card1">
-                            <div class="card__content">
-                            <img src="/assets/img1.png" alt="" />
-                                <a href=""><h3>Café Expresso</h3></a>
-                                <h5>200ml</h5>
-                                <h3>R$ 7,00</h3>
-                            </div>
-                        </li>
+                <ul class="menu__list">
+    
+                    <li class="menu__list__card">
+                        <img
+                            src="./assets/img1.png"
+                            alt="Café Expresso"
+                            class="card__img"
+                        />
+                        <h3 class="card__title">Café Expresso</h3>
+                        <p class="card__subtitle">200ml</p>
+                        <h3 class="card__price">R$ 7,00</h3>
+                    </li>
 
-                        <li class="menu__list__card card2">
-                            <div class="card__content">
-                                <img src="/assets/img2.png" alt="" />
-                                <a href=""><h3>Café com leite</h3></a>
-                                <h5>150ml</h5>
-                                <h3>R$ 10,00</h3>
-                            </div>
-                        </li>
+    
+                    <li class="menu__list__card">
+                        <img
+                            src="./assets/img2.png"
+                            alt="Café com Leite"
+                            class="card__img"
+                        />
+                        <h3 class="card__title">Café com Leite</h3>
+                        <p class="card__subtitle">150ml</p>
+                        <h3 class="card__price">R$ 10,00</h3>
+                    </li>
 
-                        <li class="menu__list__card card3">
-                            <div class="card__content">
-                            <img src="/assets/img3.png" alt="" />
-                                <a href=""><h3>Capuccino</h3></a>
-                                <h5>150ml</h5>
-                                <h3>R$ 14,00</h3>
-                            </div>
-                        </li>
+    
+                    <li class="menu__list__card">
+                        <img
+                            src="./assets/img3.png"
+                            alt="Capuccino"
+                            class="card__img"
+                        />
+                        <h3 class="card__title">Capuccino</h3>
+                        <p class="card__subtitle">150ml</p>
+                        <h3 class="card__price">R$ 14,00</h3>
+                    </li>
 
-                        <li class="menu__list__card card4">
-                            <div class="card__content">
-                            <img src="/assets/img4.png" alt="" />
-                                <a href=""><h3>Pão de Queijo</h3></a>
-                                <h5>7 Und.</h5>
-                                <h3>R$ 7,00</h3>
-                            </div>
-                        </li>
-                    </ul>
-                </section>
+    
+                    <li class="menu__list__card">
+                        <img
+                            src="./assets/img4.png"
+                            alt="Pão de Queijo"
+                            class="card__img"
+                        />
+                        <h3 class="card__title">Pão de Queijo</h3>
+                        <p class="card__subtitle">7 Und.</p>
+                        <h3 class="card__price">R$ 7,00</h3>
+                    </li>
+                </ul>
+            </section>
 
-                <section class="about">
-                    <section class="leftside">
-                        <img src="" alt="" />
+            <section class="about">
 
-                        <section class="">
-                            <img src="" alt="" />
-                            <h3>Ambiente Acolhedor</h3>
-                        </section>
+                <div class="about__image">
+                    <img
+                        src="./assets/cafe-interior.jpg"
+                        alt="Interior do Senai Coffee"
+                    />
+                </div>
 
-                        <section class="">
-                            <img src="" alt="" />
-                            <h3>Café de Qualidade</h3>
-                        </section>
 
-                        <section class="">
-                            <img src="" alt="" />
-                            <h3>Feito com carinho</h3>
-                        </section>
-                    </section>
+                <div class="about__features">
+                    <div class="feature__item">
+                        <img src="./assets/icon-people.png" alt="" />
+                        <p>Ambiente<br />Acolhedor</p>
+                    </div>
+                    <hr class="feature__divider" />
+                    <div class="feature__item">
+                        <img src="./assets/icon-coffee.png" alt="" />
+                        <p>Cafés de qualidade</p>
+                    </div>
+                    <hr class="feature__divider" />
+                    <div class="feature__item">
+                        <img src="./assets/icon-heart.png" alt="" />
+                        <p>Feito com carinho</p>
+                    </div>
+                </div>
 
-                    <section class="middleside">
-                        <br />
-                    </section>
 
-                    <section class="rightside">
-                        <h1 class="title">Sobre nós</h1>
-
-                        <img class="line" src="./assets/Line.png" alt="" />
-
-                        <p>
-                            O Senai Coffee foi criado para oferecer um ambiente
-                            acolhedor,onde alunos, professores e visitantes
-                            podem aproveitar um café de qualidade durante o dia.
-                            <br />
-                            Nosso objetivo é proporcionar momentos de pausa,
-                            conexão e inspiração.
-                        </p>
-                    </section>
-                </section>
+                <div class="about__text">
+                    <h1 class="title">Sobre nós</h1>
+                    <img
+                        class="line"
+                        src="./assets/Line.png"
+                        alt="Linha decorativa"
+                    />
+                    <p>
+                        O Senai Coffee foi criado para oferecer um<br />
+                        ambiente acolhedor, onde alunos, professores<br />
+                        e visitantes podem aproveitar um café de<br />
+                        qualidade durante o dia.
+                    </p>
+                    <p>
+                        Nosso objetivo é proporcionar momentos de<br />
+                        pausa, conexão e inspiração.
+                    </p>
+                </div>
             </section>
         </main>
 
         <footer class="footer">
-            <img class="icon" src="./assets/icon.png" alt="" />
+            <img class="icon" src="./assets/icon.png" alt="Ícone de Café" />
             <p>© 2026 Senai Coffee. Todos os direitos reservados</p>
         </footer>
     </body>
